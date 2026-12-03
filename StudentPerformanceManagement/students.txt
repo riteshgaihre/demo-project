@@ -1,0 +1,10 @@
+20031470,Ritesh G,riteshgaihre5@gmail.com,MBA,20.0
+20036095,Rakshya Bhatta,rakshya@example.com,Information Technology,78.0
+20041208,Himali Shrestha,himali@example.com,Information Technology,90.0
+1011,Muhibur Rahman Joy,muhibur@example.com,Information Technology,82.0
+1005,Emma Davis,emma@gmail.com,Information Technology,67.0
+1006,David Taylor,david@gmail.com,Information Technology,78.0
+1008,James White,james@gmail.com,Information Technology,39.0
+1009,Sophia Clark,sophia@gmail.com,Information Technology,95.0
+1010,Daniel Harris,daniel@gmail.com,Information Technology,55.0
+1007,Olivia Martin,olivia@gmail.com,Information Technology,88.0
